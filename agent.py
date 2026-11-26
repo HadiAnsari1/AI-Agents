@@ -1,4 +1,4 @@
-git --versionimport json
+import json
 import re
 import os
 from dotenv import load_dotenv
