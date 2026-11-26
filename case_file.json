@@ -1,0 +1,25 @@
+{
+  "case_title": "The Case of the Vanished Samosa Tray",
+  "scene": "Cafeteria",
+  "suspects": ["Prof. Pixel", "Chef Tensor", "Gardener Gradient", "Janitor Epoch", "Librarian Loss"],
+  "alibis": {
+    "Prof. Pixel": {"place": "Classroom", "confirmed_from": "12:45", "confirmed_until": "13:45"},
+    "Chef Tensor": {"place": "Kitchen", "confirmed_from": "12:30", "confirmed_until": "13:45"},
+    "Gardener Gradient": {"place": "Garden", "confirmed_from": "12:50", "confirmed_until": "13:28"},
+    "Janitor Epoch": {"place": "Hallway", "confirmed_from": "12:50", "confirmed_until": "13:30"},
+    "Librarian Loss": {"place": "Library", "confirmed_from": "12:50", "confirmed_until": "13:10"}
+  },
+  "travel_minutes_to_scene": {
+    "Classroom": 3,
+    "Kitchen": 2,
+    "Garden": 5,
+    "Hallway": 4,
+    "Library": 8
+  },
+  "clues": [
+    {"id": "C1", "text": "CCTV was off and theft window is 13:00 to 13:30, tray found missing at 13:30."},
+    {"id": "C2", "text": "Samosa crumbs trail leads from Cafeteria to Library."},
+    {"id": "C3", "text": "Caesar cipher with shift 3 found on note: FUXPEV OHDG WR D TXLHW SODFH"},
+    {"id": "C4", "text": "Anonymous call says Gardener was in Cafeteria at 13:15, reliability LOW."}
+  ]
+}
